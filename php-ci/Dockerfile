@@ -22,6 +22,7 @@ RUN apk update --no-cache && apk upgrade --no-cache \
         dom\
         gd \
         intl \
+        ldap \
         libxml \
         mbstring \
         pcntl \
