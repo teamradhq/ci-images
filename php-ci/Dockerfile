@@ -1,8 +1,8 @@
 ARG PHP_VERSION=8.4
 
-ARG ALPINE_VERSION=alpine3.22
+ARG ALPINE_VERSION=alpine3.24
 
-ARG COMPOSER_VERSION=2.9.8
+ARG COMPOSER_VERSION=2.11.3
 
 ARG XDEBUG_VERSION=3.5.1
 
@@ -15,7 +15,7 @@ COPY --from=mlocati/php-extension-installer /usr/bin/install-php-extensions /usr
 COPY --from=composer_bin /usr/bin/composer /usr/local/bin/composer
 
 RUN apk update --no-cache && apk upgrade --no-cache \
-    && apk add aws-cli bash docker git jq nodejs npm sqlite \
+    && apk add aws-cli bash docker git jq nodejs npm sqlite yarn \
     && install-php-extensions \
         bcmath \
         curl \
